@@ -1,0 +1,8 @@
+defaults:
+  - ../reader@reader: pillar_encoder
+  - ../backbone@backbone: convnextv2
+  - ../neck@neck: amfpn
+  - ../head@head: centerhead
+
+_target_: det3d.models.detectors.single_stage.SingleStageDetector
+

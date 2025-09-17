@@ -1,0 +1,2 @@
+_target_: det3d.models.necks.amfpn.PyramidFusionNeck
+_recursive_: False
